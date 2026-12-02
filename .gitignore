@@ -1,0 +1,6 @@
+# Byte-compiled Python cache (root and inside src/)
+__pycache__/
+*.py[cod]
+
+# Downloaded MNIST dataset binaries
+data/
