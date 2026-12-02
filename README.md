@@ -65,17 +65,27 @@ flowchart LR
 ## 3. Repository Structure
 
 ```
-pgc_exp8/
-├── lab_common.py           # data loading, network, training and evaluation, result saving
-├── step0_check.py          # GPU / CUDA / Tensor Core check
-├── step2_fp32.py           # FP32 baseline (batch 128)
-├── step3_see_autocast.py   # shows dtype behaviour inside autocast
-├── step3_amp.py            # AMP run (batch 128)
-├── step4_batch_sweep.py    # 2 modes x 4 batch sizes, OOM-safe
-├── step5_compare.py        # table, speed-up, memory saving, chart
-├── results.csv             # all saved runs
-├── comparison.png          # time and memory bar charts
-└── data/                   # downloaded dataset
+PGC-Experiment-08-Mixed-Precision-Model-Training/
+├── .gitignore
+├── README.md
+├── src/
+│   ├── lab_common.py
+│   ├── step0_check.py
+│   ├── step2_fp32.py
+│   ├── step3_see_autocast.py
+│   ├── step3_amp.py
+│   ├── step4_batch_sweep.py
+│   └── step5_compare.py
+├── results/
+│   └── results.csv
+├── graphs/
+│   └── comparison.png
+└── screenshots/
+    ├── 01_step0_gpu_check_and_lab_common_setup.png
+    ├── 02_step2_fp32_baseline_training_bs128.png
+    ├── 03_step3_autocast_check_and_amp_training_bs128.png
+    ├── 04_step4_batch_size_sweep_execution.png
+    └── 05_step5_comparison_table_and_chart_generation.png
 ```
 
 ---
